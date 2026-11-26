@@ -46,7 +46,7 @@ in the repository.
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/TomasMagarotti/web-security-lab.git
 cd web-security-lab
 ```
 
